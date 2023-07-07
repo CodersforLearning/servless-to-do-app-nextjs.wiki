@@ -50,6 +50,8 @@ Once completed, created a file called `prisma.ts` in the `/app` that looks like 
 import { PrismaClient } from '@prisma/client'
 
 const prisma = new PrismaClient()
+
+export default prisma;
 ```
 
 
