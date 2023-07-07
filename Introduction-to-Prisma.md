@@ -45,4 +45,12 @@ We will also need the Prisma Client for us to communicate with the Prisma API. T
 npm install @prisma/client
 ```
 
+Once completed, created a file called `prisma.ts` in the `/app` that looks like so
+```ts
+import { PrismaClient } from '@prisma/client'
+
+const prisma = new PrismaClient()
+```
+
+
 
