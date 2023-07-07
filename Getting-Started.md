@@ -11,7 +11,7 @@ We will return to Vercel later on.
 
 
 # Setting Up Supabase - Our Baas
-Supabase is an open-source platform that provides Backend-as-a-Service. We will use it to host a PostgresSQL database where we can store our data.
+Supabase is an open-source platform that provides Backend-as-a-Service. We will use it to host a PostgresSQL database where we can store our data as well as authenticate users.
 
 To get started with Supabase, simply create an account, or continue with your GitHub account from [here](https://supabase.com/dashboard/sign-in).
 
@@ -30,11 +30,12 @@ While Supabase provisions your database, it's time to set up your environment.
 # Initialising Your App
 Open up VS Code and navigate to a folder where your project will live.   
 
-Please ensure you have npm installed on your machine. You can check if you do by running `npm --version` in your terminal.
+Please ensure you have npm installed on your machine. You can check if you do by running `npm --version` in your terminal.   \
+We want to include authentication in our app using Supabase. We can do this straight through the create command to save us a lot of hassle in building the components and logic. We will come back to this a little later.
 
 To intialise your NextJS app, run:
 ```
-npx create-next-app@latest --ts [NAME_OF_YOUR_APP]
+npx create-next-app@latest --ts [NAME_OF_YOUR_APP] -e with-supabase
 ```
 
 This will generate the code and folder structure needed to start coding your app using NextJS and Typescript.   
