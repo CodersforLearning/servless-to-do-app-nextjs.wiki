@@ -28,6 +28,7 @@ model Post {
   id Int @id @default(autoincrement())
   content String
 }
+```
 
 # Relations
 A relation is a connection between two models in the Prisma schema.
@@ -36,18 +37,17 @@ To create a one-to-many relation between the User and Post table, we can do:
 ```prisma
 model User {
   id Int @id @default(autoincrement())
-  userId String
-  username String
   name String
   email String
-  posts Post[]
+  tickets Ticket[]
 }
 
-model Post {
+model Ticket {
   id Int @id @default(autoincrement())
-  content String
-  author User @relation(fields: [authorId], references: [id])
-  authorId Int
+  title String
+  description String
+  assignee User @relation(fields: [assigneeId], references: [id])
+  assigneeId Int
 }
 ```
 
