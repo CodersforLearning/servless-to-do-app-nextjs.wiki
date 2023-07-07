@@ -40,5 +40,9 @@ DATABASE_URL="postgresql://postgres:[YOUR-PASSWORD]@db.moqluuxezmzfmrpaiosr.supa
 ```
 Remember to replace `[YOUR-PASSWORD]` with the password you set for your project in the initial setup. Told you it was important to remember it.
 
+We will also need the Prisma Client for us to communicate with the Prisma API. To install, run
+```
+npm install @prisma.client
+```
 
 
