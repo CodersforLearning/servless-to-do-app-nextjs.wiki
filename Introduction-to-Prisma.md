@@ -42,7 +42,7 @@ Remember to replace `[YOUR-PASSWORD]` with the password you set for your project
 
 We will also need the Prisma Client for us to communicate with the Prisma API. To install, run
 ```
-npm install @prisma.client
+npm install @prisma/client
 ```
 
 
