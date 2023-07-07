@@ -37,7 +37,14 @@ To intialise your NextJS app, run:
 npx create-next-app@latest --ts [NAME_OF_YOUR_APP]
 ```
 
-This will generate the code and folder structure needed to start coding your app using NextJS and Typescript.
+This will generate the code and folder structure needed to start coding your app using NextJS and Typescript.   
+Ensure to navigate into your folder once it is completed.
+
+To start your server, run   
+```
+npm run dev
+```
+then go to `http://localhost:3000` in your browser.
 
 # Next: Prisma
 You're all ready to get started building! Good luck and have fun!
