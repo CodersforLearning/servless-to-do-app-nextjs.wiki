@@ -1,4 +1,12 @@
-In our create-next-app command, we include the argument `with-supabase`. This generates a site that has implemented all the log in and sign up features for us. We just need to configure the app to work with our Supabase project.
+# Note
+May not cover, but offers starting details.
+
+# Getting Started
+In our create-next-app command, we can include the argument `with-supabase` and run command
+```
+npx create-next-app@latest {app_name} -e with-supabase`
+```
+This generates a site that has implemented all the log in and sign up features for us. We just need to configure the app to work with our Supabase project.
 
 To do so, we need to set the following environment variables in the `.env` file
 ```env
