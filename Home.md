@@ -1,1 +1,1 @@
-Welcome to the servless-to-do-app-nextjs wiki!
+Welcome to the servless tutorial wiki!
